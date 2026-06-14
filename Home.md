@@ -1,1 +1,41 @@
-Welcome to the fermiviewer wiki!
+# FermiViewer
+
+**Electron-microscopy image analysis in the browser** — TEM/STEM image
+viewing, EELS / EDS / diffraction analysis, a full measurement suite, and
+image processing. Python (FastAPI) backend + React frontend + an optional
+Tauri desktop shell. A ground-up port of the MATLAB
+[fermi-viewer](https://github.com/pquarterman17/fermi-viewer), verified
+against frozen MATLAB reference outputs and cross-validated against
+[rosettasciio](https://github.com/hyperspy/rosettasciio).
+
+![FermiViewer overview](https://raw.githubusercontent.com/pquarterman17/fermiviewer/main/docs/images/overview.png)
+
+## What it does
+
+- **Open many formats** — DM3/DM4 (Gatan), BCF (Bruker), SER (TIA), MRC,
+  TIFF, PNG/JPEG, headerless RAW, and Bruker Nanoscope **AFM** maps.
+- **View** — GPU window/level/gamma with real-value contrast, a library of
+  colormaps, a calibrated **color scale bar**, and a calibrated lateral
+  **scale bar**.
+- **Measure** — line/box profiles, distances, angles, ROIs (rect/ellipse)
+  with live statistics, plus text/arrow/box annotations.
+- **Analyze** — EELS (background, signal maps, quantification, thickness,
+  Kramers–Kronig), EDS (Cliff–Lorimer / ZAF composition maps, composite
+  overlays), diffraction (spot detection, phase indexing, d-spacings),
+  GPA strain, CTF, atom columns, particles, grains, FFT filtering, drift
+  alignment.
+- **Export** — publication figures with baked-in scale and color bars.
+
+## Documentation
+
+| Page | What's inside |
+|---|---|
+| **[Getting Started](Getting-Started)** | Install options and opening your first image |
+| **[Viewing & Display](Viewing-and-Display)** | Contrast, colormaps, the calibrated color scale, scale bar |
+| **[Measurements](Measurements)** | Profiles, distances, ROIs, annotations |
+| **[Analysis Workshops](Analysis-Workshops)** | EELS, EDS, diffraction, and more |
+| **[AFM Support](AFM-Support)** | Bruker Nanoscope height maps + the Z-scale color bar |
+| **[Supported Formats](Supported-Formats)** | The full import table |
+
+> Screenshots throughout this wiki are captured from real datasets — a
+> STEM HAADF image, a Bruker AFM scan, and an EELS spectrum-image.
