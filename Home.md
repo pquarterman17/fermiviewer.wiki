@@ -22,8 +22,9 @@ against frozen MATLAB reference outputs and cross-validated against
 - **Analyze** — EELS (background, signal maps, quantification, thickness,
   Kramers–Kronig), EDS (Cliff–Lorimer / ZAF composition maps, composite
   overlays), diffraction (spot detection, phase indexing, d-spacings),
-  GPA strain, CTF, atom columns, particles, grains, FFT filtering, drift
-  alignment.
+  GPA strain, CTF, atom columns, particles, **grains** (with a
+  paint-to-train classifier), **cross-section layers**, FFT filtering,
+  drift alignment.
 - **Export** — publication figures with baked-in scale and color bars.
 
 ## Documentation
@@ -34,6 +35,7 @@ against frozen MATLAB reference outputs and cross-validated against
 | **[Viewing & Display](Viewing-and-Display)** | Contrast, colormaps, the calibrated color scale, scale bar |
 | **[Measurements](Measurements)** | Profiles, distances, ROIs, annotations |
 | **[Analysis Workshops](Analysis-Workshops)** | EELS, EDS, diffraction, and more |
+| **[Structure & Grains](Structure-and-Grains)** | Grain segmentation (incl. paint-to-train) + cross-section layers |
 | **[AFM Support](AFM-Support)** | Bruker Nanoscope height maps + the Z-scale color bar |
 | **[Supported Formats](Supported-Formats)** | The full import table |
 

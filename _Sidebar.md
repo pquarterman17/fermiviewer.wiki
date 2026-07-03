@@ -5,6 +5,7 @@
 - [Viewing & Display](Viewing-and-Display)
 - [Measurements](Measurements)
 - [Analysis Workshops](Analysis-Workshops)
+- [Structure & Grains](Structure-and-Grains)
 - [AFM Support](AFM-Support)
 - [Supported Formats](Supported-Formats)
 

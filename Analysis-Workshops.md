@@ -42,8 +42,9 @@ The **Diff** tab indexes diffraction patterns:
 ## More tools
 
 The **Analysis** and **Window** menus also expose GPA strain mapping, CTF
-estimation, atom-column finding, particle/grain segmentation, FFT masking
-and filtering, drift alignment, and a surface/3-D plot — each in its own
-window.
+estimation, atom-column finding, particle detection, FFT masking and
+filtering, drift alignment, and a surface/3-D plot — each in its own
+window. Grain segmentation and cross-section layer analysis have their own
+page: **[Structure & Grains](Structure-and-Grains)**.
 
-Next: **[AFM Support](AFM-Support)**.
+Next: **[Structure & Grains](Structure-and-Grains)**.
