@@ -80,13 +80,44 @@ across the field of view, and quantifies the interface roughness two ways.
   reject thickness fringes.
 - **Sensitivity** and an optional **# layers** hint control how many
   interfaces survive.
-- **Roughness** — tick **waviness (σ_w)** to add the geometric,
-  column-by-column interface trace alongside the transition-sharpness σ_erf.
+- **Roughness** — tick **waviness (σ_w)** to trace each interface
+  column-by-column. σ_w is measured rigorously — far beyond a
+  point-to-point cursor measurement: the trace is **detrended** (tilt and
+  substrate bow removed), outlier columns are rejected (with a "% columns
+  OK" quality flag), the shot-noise edge-localisation jitter is estimated
+  and **subtracted in quadrature**, and a block-bootstrap **95% confidence
+  interval** accompanies every value in the table.
 - **de-curtain (FIB)** — a robust median collapse + FFT notch that
   suppresses FIB curtaining artifacts before analysis.
 - **Level** rotates the image so the layers sit horizontal; **edit on
   stage** lets you drag, add, or remove interfaces, and the fit recomputes.
 
-Export the per-layer table (thickness, σ_erf, σ_w) as **CSV**.
+### Interface detail
+
+Click an interface number under the table — or **click its dashed line on
+the image** — for the full roughness report:
+
+- **σ_w ± CI** with the raw σ and noise floor it was derived from.
+- **Correlation length ξ and Hurst exponent H** from a self-affine
+  height–height-correlation fit — the same roughness language as
+  XRR/AFM analysis.
+- **σ_chem** — the intrinsic (chemical) transition width, decomposed as
+  √(σ_erf² − σ_w²): the erf width of the laterally averaged profile
+  convolves real compositional grading with geometric waviness, and this
+  removes the waviness part.
+- **Roughness spectrum** — a log–log PSD of the interface trace. Enter an
+  approximate **foil thickness** (`≈ foil t`) and the projection-limited
+  region is shaded: a TEM cross-section averages through the foil, so
+  roughness at lateral wavelengths shorter than the foil is invisible and
+  σ_w reads as a **lower bound**.
+- **conf r** (in the table) — the correlation between a layer's two
+  interface traces: r ≈ 1 means the top interface replicates the bottom
+  one (conformal growth); r ≈ 0 means the roughness is independent.
+
+The theory (formulas, references) is documented in the repo under
+[`docs/theory/interface-roughness.md`](https://github.com/pquarterman17/fermiviewer/blob/main/docs/theory/interface-roughness.md).
+
+Export the per-layer + per-interface table (thickness, σ_erf, σ_w ± CI,
+quality, ξ, H, σ_chem) as **CSV**.
 
 Next: **[AFM Support](AFM-Support)**.
