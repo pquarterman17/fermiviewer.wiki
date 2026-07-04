@@ -26,6 +26,9 @@ against frozen MATLAB reference outputs and cross-validated against
   paint-to-train classifier), **cross-section layers**, FFT filtering,
   drift alignment.
 - **Export** — publication figures with baked-in scale and color bars.
+- **Install anywhere** — Windows installer, standalone server, from
+  source, or an offline `fv-offline-*.zip` bundle for air-gapped lab
+  machines (needs only a 64-bit Python, no internet or admin rights).
 
 ## Documentation
 
