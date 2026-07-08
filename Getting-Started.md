@@ -23,6 +23,22 @@ Download `fv-server-win64.zip` from the same release, unzip, and run
 `fv-server\fv-server.exe`. It starts the app at <http://127.0.0.1:8000>
 and opens your browser; it exits when the last tab closes.
 
+### From PyPI (`pip` / `uv`)
+
+FermiViewer is [on PyPI](https://pypi.org/project/fermiviewer/) with the
+web UI already baked into the wheel — no Node, no checkout, no release
+download; any 64-bit Python 3.10+ works:
+
+```powershell
+uv tool install fermiviewer              # exposes `fermiviewer` on PATH
+fermiviewer                              # launch from anywhere
+fermiviewer C:\data\session-42           # …or point it at a folder
+```
+
+`pip install fermiviewer` works too (same wheel; use pip if you don't
+have uv). The in-app **Open** dialog defaults to the folder you launched
+from, and `fv` is a short alias for the same command.
+
 ### From source
 
 Requires [uv](https://docs.astral.sh/uv/) (Python is fetched
