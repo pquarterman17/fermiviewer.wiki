@@ -7,6 +7,7 @@
 - [Analysis Workshops](Analysis-Workshops)
 - [Structure & Grains](Structure-and-Grains)
 - [AFM Support](AFM-Support)
+- [Keyboard & Accessibility](Keyboard-and-Accessibility)
 - [Supported Formats](Supported-Formats)
 
 ---

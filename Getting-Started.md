@@ -116,5 +116,8 @@ in the **inspector** (right).
   image tools and the analysis workshops.
 - Press **?** for the full keyboard map and **⌘K / Ctrl-K** for the command
   palette (search every action by name).
+- Prefer the keyboard? Tab moves between regions and the arrow keys move
+  within them — the whole app works without a mouse. See
+  **[Keyboard & Accessibility](Keyboard-and-Accessibility)**.
 
 Next: **[Viewing & Display](Viewing-and-Display)**.

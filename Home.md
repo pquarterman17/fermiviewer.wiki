@@ -25,6 +25,9 @@ against frozen MATLAB reference outputs and cross-validated against
   GPA strain, CTF, atom columns, particles, **grains** (with a
   paint-to-train classifier), **cross-section layers**, FFT filtering,
   drift alignment.
+- **Work without a mouse** — the menu bar, image library, dialogs, and
+  context menus are fully keyboard-operable, with screen-reader roles
+  throughout and dark/light themes.
 - **Export** — publication figures with baked-in scale and color bars.
 - **Install anywhere** — Windows installer, standalone server, from
   source, or an offline `fv-offline-*.zip` bundle for air-gapped lab
@@ -40,6 +43,7 @@ against frozen MATLAB reference outputs and cross-validated against
 | **[Analysis Workshops](Analysis-Workshops)** | EELS, EDS, diffraction, and more |
 | **[Structure & Grains](Structure-and-Grains)** | Grain segmentation (incl. paint-to-train) + cross-section layers |
 | **[AFM Support](AFM-Support)** | Bruker Nanoscope height maps + the Z-scale color bar |
+| **[Keyboard & Accessibility](Keyboard-and-Accessibility)** | Working without a mouse, screen-reader support, themes and density |
 | **[Supported Formats](Supported-Formats)** | The full import table |
 
 > Screenshots throughout this wiki are captured from real datasets — a
