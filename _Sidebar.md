@@ -6,6 +6,7 @@
 - [Measurements](Measurements)
 - [Analysis Workshops](Analysis-Workshops)
 - [Structure & Grains](Structure-and-Grains)
+- [4D-STEM](4D-STEM)
 - [Scripting & Automation](Scripting-and-Automation)
 - [AFM Support](AFM-Support)
 - [Keyboard & Accessibility](Keyboard-and-Accessibility)

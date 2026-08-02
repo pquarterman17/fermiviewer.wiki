@@ -42,7 +42,7 @@ from, and `fv` is a short alias for the same command.
 ### From source
 
 Requires [uv](https://docs.astral.sh/uv/) (Python is fetched
-automatically) and Node 20+. Get the code with `git clone`, or download
+automatically) and Node 22+. Get the code with `git clone`, or download
 *Source code (zip)* from any
 [release](https://github.com/pquarterman17/fermiviewer/releases/latest)
 and extract it — no git needed:
@@ -112,8 +112,9 @@ in the **inspector** (right).
   hand tool) to pan, **F** to fit, **1** for actual size.
 - The **float toolbar** at the top of the stage holds the measurement and
   zoom tools.
-- The **inspector** tabs — *Image · EELS · EDS · Diff* — switch between
-  image tools and the analysis workshops.
+- The **inspector** tabs — *Image · Elemental · Diff* — switch between
+  image tools and the analysis workshops (*Elemental* covers both EELS and
+  EDS).
 - Press **?** for the full keyboard map and **⌘K / Ctrl-K** for the command
   palette (search every action by name).
 - Prefer the keyboard? Tab moves between regions and the arrow keys move
