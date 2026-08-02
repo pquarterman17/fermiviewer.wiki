@@ -6,6 +6,7 @@
 - [Measurements](Measurements)
 - [Analysis Workshops](Analysis-Workshops)
 - [Structure & Grains](Structure-and-Grains)
+- [Scripting & Automation](Scripting-and-Automation)
 - [AFM Support](AFM-Support)
 - [Keyboard & Accessibility](Keyboard-and-Accessibility)
 - [Supported Formats](Supported-Formats)
