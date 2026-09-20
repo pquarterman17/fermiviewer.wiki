@@ -89,8 +89,15 @@ across the field of view, and quantifies the interface roughness two ways.
   interval** accompanies every value in the table.
 - **de-curtain (FIB)** — a robust median collapse + FFT notch that
   suppresses FIB curtaining artifacts before analysis.
-- **Level** rotates the image so the layers sit horizontal; **edit on
-  stage** lets you drag, add, or remove interfaces, and the fit recomputes.
+- **Tilt correction** — drag the shared tilt handle on the stage to
+  re-integrate the profile along the stack's real growth direction. This is
+  not a cosmetic rotation: it prevents a tilted sharp interface from being
+  averaged into an apparently broad one. On non-square pixels, the physical
+  scale is projected onto the corrected direction.
+- **Edit on stage** lets you drag, add, or remove interfaces, and the fit
+  recomputes. Detected and manually edited runs persist as separate result
+  records so the operator's judgement is not confused with the detector's
+  original proposal.
 
 ### Interface detail
 
@@ -113,11 +120,17 @@ the image** — for the full roughness report:
 - **conf r** (in the table) — the correlation between a layer's two
   interface traces: r ≈ 1 means the top interface replicates the bottom
   one (conformal growth); r ≈ 0 means the roughness is independent.
+- **Window-limited trace warning** — if the interface reaches the edge of
+  its per-column search window, σ_w is explicitly marked as a lower bound;
+  widen the trace window and rerun rather than trusting a clipped trace.
 
 The theory (formulas, references) is documented in the repo under
 [`docs/theory/interface-roughness.md`](https://github.com/pquarterman17/fermiviewer/blob/main/docs/theory/interface-roughness.md).
 
 Export the per-layer + per-interface table (thickness, σ_erf, σ_w ± CI,
-quality, ξ, H, σ_chem) as **CSV**.
+quality, ξ, H, σ_chem) as **CSV**. The depth-profile export includes both
+profile pixels and calibrated depth, and the Report step can export without
+the optional per-layer grain analysis; missing optional work is recorded as
+a limitation rather than silently disabling the button.
 
 Next: **[AFM Support](AFM-Support)**.

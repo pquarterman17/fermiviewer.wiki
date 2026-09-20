@@ -26,7 +26,9 @@ technique:
   spectrum's line markers, and the composition profile.
 - **Quantify** — EELS relative composition from edge integrals; EDS
   Cliff–Lorimer / ZAF / ζ-factor composition, with mass-thickness and
-  uncertainty for ζ-factor.
+  uncertainty for ζ-factor. Quantitative EDS results also report counting,
+  interference, residual, absorption, factor-voltage, and fallback-
+  calibration findings beside the numbers rather than hiding them.
 - **EELS-only**: thickness (t/λ) via the log-ratio / Fourier-log methods,
   plus **Kramers–Kronig** and **SVD** denoising utilities.
 - **EDS-only**: spectrum zoom (drag to zoom the energy axis, wheel to zoom
@@ -37,6 +39,14 @@ technique:
 Pick the **Edge** vs **Region** mode (EELS) or shift+drag the energy window
 (EDS), and read the result; for a spectrum-image, choose a region on the
 stage to get its summed spectrum.
+
+For instrument-specific quantification, FermiViewer can measure a known
+standard over the whole cube or a named reference region and derive EDS
+Cliff–Lorimer k factors, Watanabe ζ factors, or EELS partial cross-sections.
+The composition basis (wt% or at%), acquisition conditions, integration
+windows, standard version, region, uncertainty, and model comparison are
+stored with the immutable factor set. See
+**[Calibration & Standards](Calibration-and-Standards)**.
 
 ## Diffraction
 

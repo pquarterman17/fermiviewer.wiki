@@ -1,4 +1,12 @@
-Everything the GUI can do is also a headless Python surface — `fermiviewer.api` — the same engine the server and a notebook both use, with no FastAPI/browser dependency. This page is the entry point; the full generated reference and complete worked scripts live in the main repo.
+# Scripting & Automation
+
+Every registered analysis operation is also a headless Python surface —
+`fermiviewer.api` — the same engine the server and a notebook both use,
+with no FastAPI/browser dependency. Current coverage is **75 of 83 analysis
+endpoints**; the eight remaining endpoints are parked 4D-STEM/tomography
+work. The generated coverage audit names every route and any gap. This page
+is the entry point; the full generated reference and complete worked scripts
+live in the main repo.
 
 ## 10-line quickstart
 
@@ -20,13 +28,14 @@ print(denoised.methods())       # "scan.dm4 was processed with fermiviewer X.Y.Z
 |---|---|
 | `fv.open(path)` / `fv.Session()` | Load any registered format into an `Image`; a `Session` tracks opened + derived images and their lineage |
 | `Image.<op>(**params)` | Every registered op as a method — `.gaussian()`, `.eds_quantify()`, `.roughness()`, ... — returns a `Result` |
-| `Image.pipeline([{"op": ..., "params": {...}}, ...])` | Run a whole recipe (the same shape a saved batch preset uses) in one call |
+| `Image.pipeline([{"op": ..., "params": {...}, "inputs": {...}}, ...], reference=other)` | Run a whole recipe, including named auxiliary images (the same shape a saved batch preset uses), in one call |
 | `Result.value` / `.image` / `.params` | A plain value (scalar/table), a derived `Image`, and the resolved parameters |
 | `Result.to_csv()` / `.to_json()` | Export a dict-shaped result as a table |
 | `Image.methods()` / `.provenance_json()` | A reproducible methods paragraph / full JSON ancestry for that image's pipeline |
-| **op categories** | `filter`, `geometry`, `analysis`, `eels`, `eds`, `diffraction` |
+| **op categories** | `filter`, `geometry`, `analysis`, `spectral`, `eels`, `eds`, `diffraction` |
 
 - **Full generated API reference** (every class, method, and op parameter, regenerated from source): [docs/api-reference.md](https://github.com/pquarterman17/fermiviewer/blob/main/docs/api-reference.md)
+- **GUI/headless coverage audit** (every analysis endpoint and registered op): [docs/operation-coverage.md](https://github.com/pquarterman17/fermiviewer/blob/main/docs/operation-coverage.md)
 - **Worked example scripts** (filters + roughness, EDS quantification, real corpus data): [examples/](https://github.com/pquarterman17/fermiviewer/tree/main/examples)
 
 ## Headless batch runs — `fv --script`

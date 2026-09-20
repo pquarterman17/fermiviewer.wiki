@@ -5,6 +5,7 @@
 - [Viewing & Display](Viewing-and-Display)
 - [Measurements](Measurements)
 - [Analysis Workshops](Analysis-Workshops)
+- [Calibration & Standards](Calibration-and-Standards)
 - [Structure & Grains](Structure-and-Grains)
 - [4D-STEM](4D-STEM)
 - [Scripting & Automation](Scripting-and-Automation)
